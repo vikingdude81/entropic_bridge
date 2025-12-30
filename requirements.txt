@@ -1,0 +1,28 @@
+# Entropic Bridge Experiment - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core LLM inference
+# Note: llama-cpp-python with CUDA requires special installation
+# Use: pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121
+llama-cpp-python>=0.3.0
+
+# Numerical computing
+numpy>=1.24.0
+scipy>=1.11.0
+pandas>=2.0.0
+
+# Semantic analysis
+sentence-transformers>=2.2.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Terminal UI
+rich>=13.0.0
+
+# Model downloading
+huggingface-hub>=0.20.0
+
+# Statistics
+statsmodels>=0.14.0
